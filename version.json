@@ -1,5 +1,5 @@
 {
-  "versionCode": 2,
-  "versionName": "0.2",
-  "notes": "Fixes art and photos not changing on the TV, new iPhone-style look, new icon, Diagnostics and one-tap updates."
+  "versionCode": 3,
+  "versionName": "0.2.1",
+  "notes": "Fixes 'Couldn't download' when adding museum art to the Frame."
 }
